@@ -1,4 +1,4 @@
-The Ads Store
+# The Ads Store
 
 Advertising Store created from scratch
 
