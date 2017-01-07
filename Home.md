@@ -13,7 +13,7 @@ Go to the main folder of the project "adsstore" and run composer, only to use th
 
 `composer install`
 
-## 1. setup
+## 2. setup
 
 Open config/conf.php and enter the database configuration   
 $config['database'] = [  
