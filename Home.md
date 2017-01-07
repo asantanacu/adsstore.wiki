@@ -6,14 +6,14 @@ Advertising Store created from scratch
 
 PHP >= 5.6
 
-1. ## install
+## 1. install
 
 Clone in a PHP server and point the host to public folder (../adsstore/public).  
 Go to the main folder of the project "adsstore" and run composer, only to use the autoload for namespaces and the external package "fzaninotto/faker".
 
 `composer install`
 
-2. ## setup
+## 1. setup
 
 Open config/conf.php and enter the database configuration   
 $config['database'] = [  
@@ -24,19 +24,19 @@ $config['database'] = [
 'password' => 'secret'  
 ];  
 
-3. * ## import database schema
+## 1. import database schema
 
 Go to the main folder of the project "adsstore" and run follow command
 
 `php adsstore database --file=database.sql`
 
-4. ## seed with fake data
+## 1. seed with fake data
 
 Go to the main folder of the project "adsstore" and run follow command
 
 `php adsstore seed --fake`
 
-5. ## commands available
+## 1. commands available
 
 ### search
 
