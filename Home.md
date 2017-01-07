@@ -2,7 +2,7 @@
 
 Advertising Store created from scratch
 
-dependency
+## dependency
 
 PHP >= 5.6
 
@@ -10,6 +10,7 @@ PHP >= 5.6
 
 Clone in a PHP server and point the host to public folder (../adsstore/public).
 Go to the main folder of the project "adsstore" and run composer, only to use the autoload for namespaces and the external package "fzaninotto/faker".
+
 composer install
 
 ## setup
