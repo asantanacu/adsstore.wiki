@@ -6,13 +6,13 @@ dependency
 
 PHP >= 5.6
 
-install
+## install
 
 Clone in a PHP server and point the host to public folder (../adsstore/public).
 Go to the main folder of the project "adsstore" and run composer, only to use the autoload for namespaces and the external package "fzaninotto/faker".
 composer install
 
-setup
+## setup
 
 Open config/conf.php and enter the database configuration
 $config['database'] = [
@@ -23,19 +23,19 @@ $config['database'] = [
 'password' => 'secret'
 ];
 
-import database schema
+## import database schema
 
 Go to the main folder of the project "adsstore" and run follow command
 php adsstore database --file=database.sql
 
-seed with fake data
+## seed with fake data
 
 Go to the main folder of the project "adsstore" and run follow command
 php adsstore seed --fake
 
-commands available
+## commands available
 
-search
+### search
 
 command search allow ask for a number of images filter by tags, width and heigh
 ex. php adsstore search --tags="red,visa" --amount=5 --width=700 --height=600 --match_all --pretty
@@ -47,14 +47,14 @@ ex. php adsstore search --tags="red,visa" --amount=5 --width=700 --height=600 --
 "--height" => optional, return only images with the indicated heigth
 "--pretty" => optional, make the response human readable
 
-database
+### database
 
 command to run script file in the database
 ex. php adsstore database --file="file.sql"
 
 "--file" => required, file with sql statements
 
-seed
+### seed
 
 command to insert data in the database
 ex php adsstore database --fake
