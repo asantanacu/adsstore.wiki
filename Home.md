@@ -24,21 +24,21 @@ $config['database'] = [
 'password' => 'secret'  
 ];  
 
-## 1. import database schema
+## 3. import database schema
 
 Go to the main folder of the project "adsstore" and run follow command
 
 `php adsstore database --file=database.sql`
 
-## 1. seed with fake data
+## 4. seed with fake data
 
 Go to the main folder of the project "adsstore" and run follow command
 
 `php adsstore seed --fake`
 
-## 1. commands available
+## 5. commands available
 
-### search
+### 5.1 search
 
 command search allow ask for a number of images filter by tags, width and heigh
 
@@ -51,7 +51,7 @@ ex. `php adsstore search --tags="red,visa" --amount=5 --width=700 --height=600 -
 "--height" => optional, return only images with the indicated heigth  
 "--pretty" => optional, make the response human readable  
 
-### database
+### 5.2 database
 
 command to run script file in the database
 
@@ -59,7 +59,7 @@ ex. `php adsstore database --file="file.sql"`
 
 "--file" => required, file with sql statements
 
-### seed
+### 5.3 seed
 
 command to insert data in the database
 
